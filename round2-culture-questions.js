@@ -4,7 +4,7 @@ const packs=window.CX_COMPANY_PACKS=window.CX_COMPANY_PACKS||[];
 const pulse={
   "id": "pulse-round2",
   "name": "펄스코퍼레이션 2차 면접",
-  "role": "비그룸 CS · 최종 면접 / 컬처핏",
+  "role": "비그룸 CS · 2차 면접 / 컬처핏",
   "memo": "2026-12-08 준비한 기본 질문 9개와 컬처핏 38개. 1차에서 실제로 질문받은 퇴사 사유와 CS/CX 관점, 주변 평가를 우선 연습하세요. 실제 면접 질문은 아니며 친구 평가 등은 본인 경험에 맞게 수정하세요. 마지막에 팀 구성, 직속 상사, 채용 사유, 의사결정 방식, 실제 근무조건을 확인하세요.",
   "questions": [
     {
@@ -1002,6 +1002,27 @@ if(honey){
 const extra=[
   {
     "category": "기본",
+    "question": "이전 회사들의 퇴사 사유는 무엇인가요?",
+    "answer": "과거에는 고객 상담 외에 서비스 운영과 개선 업무를 경험하고 싶어 이직을 결정했습니다. 이후 기업 고객 온보딩, 운영 정책, VOC 관리 등을 실제로 경험했습니다. 직전 회사에서는 회사 사정으로 권고사직을 받았습니다. 지금은 업무 명칭보다 제가 잘하는 일을 기준으로 회사를 선택하고 있습니다.",
+    "followUps": [
+      {
+        "question": "CS가 싫어서 퇴사한 것 아닌가요? 솔직하게 말해 주세요.",
+        "answer": "지금 말씀드린 내용이 실제 제 생각입니다. 당시에는 업무 영역을 넓히는 것이 중요했고, 여러 업무를 경험한 지금은 제가 잘하는 일이 명확해졌습니다. 과거와 현재의 선택 기준이 달라진 것입니다."
+      }
+    ],
+    "importance": "높음",
+    "notes": "회사별 퇴사 사유는 실제 사실대로 구분하여 답하세요.",
+    "id": "honeyplant-91",
+    "sourceNumber": "A-91",
+    "keywords": [
+      "허니플랜트",
+      "기본",
+      "컬처핏"
+    ],
+    "retry": false
+  },
+  {
+    "category": "기본",
     "question": "본인이 생각하는 좋은 고객 서비스란 무엇인가요?",
     "answer": "고객이 같은 문제로 다시 문의하지 않아도 되는 서비스라고 생각합니다. 친절함도 중요하지만 정확하고 신속한 해결이 우선입니다. 즉시 해결하기 어려우면 처리 상황과 다음 안내 시점을 알려드리고, 회사의 기준 안에서 납득할 수 있는 해결책을 제시하는 것이 중요합니다.",
     "followUps": [
@@ -1012,8 +1033,8 @@ const extra=[
     ],
     "importance": "높음",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-91",
-    "sourceNumber": "A-91",
+    "id": "honeyplant-92",
+    "sourceNumber": "A-92",
     "keywords": [
       "허니플랜트",
       "기본",
@@ -1033,8 +1054,8 @@ const extra=[
     ],
     "importance": "높음",
     "notes": "개인 성향과 주변의 실제 평가에 맞는 경우에만 사용하세요.",
-    "id": "honeyplant-92",
-    "sourceNumber": "A-92",
+    "id": "honeyplant-93",
+    "sourceNumber": "A-93",
     "keywords": [
       "허니플랜트",
       "성격",
@@ -1054,8 +1075,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-93",
-    "sourceNumber": "A-93",
+    "id": "honeyplant-94",
+    "sourceNumber": "A-94",
     "keywords": [
       "허니플랜트",
       "성격",
@@ -1075,8 +1096,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "개인 성향과 주변의 실제 평가에 맞는 경우에만 사용하세요.",
-    "id": "honeyplant-94",
-    "sourceNumber": "A-94",
+    "id": "honeyplant-95",
+    "sourceNumber": "A-95",
     "keywords": [
       "허니플랜트",
       "성격",
@@ -1096,8 +1117,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-95",
-    "sourceNumber": "A-95",
+    "id": "honeyplant-96",
+    "sourceNumber": "A-96",
     "keywords": [
       "허니플랜트",
       "성격",
@@ -1117,8 +1138,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-96",
-    "sourceNumber": "A-96",
+    "id": "honeyplant-97",
+    "sourceNumber": "A-97",
     "keywords": [
       "허니플랜트",
       "성격",
@@ -1138,8 +1159,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "개인 성향과 주변의 실제 평가에 맞는 경우에만 사용하세요.",
-    "id": "honeyplant-97",
-    "sourceNumber": "A-97",
+    "id": "honeyplant-98",
+    "sourceNumber": "A-98",
     "keywords": [
       "허니플랜트",
       "성격",
@@ -1159,8 +1180,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-98",
-    "sourceNumber": "A-98",
+    "id": "honeyplant-99",
+    "sourceNumber": "A-99",
     "keywords": [
       "허니플랜트",
       "가치관",
@@ -1180,8 +1201,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-99",
-    "sourceNumber": "A-99",
+    "id": "honeyplant-100",
+    "sourceNumber": "A-100",
     "keywords": [
       "허니플랜트",
       "가치관",
@@ -1201,8 +1222,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-100",
-    "sourceNumber": "A-100",
+    "id": "honeyplant-101",
+    "sourceNumber": "A-101",
     "keywords": [
       "허니플랜트",
       "가치관",
@@ -1222,8 +1243,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-101",
-    "sourceNumber": "A-101",
+    "id": "honeyplant-102",
+    "sourceNumber": "A-102",
     "keywords": [
       "허니플랜트",
       "가치관",
@@ -1243,8 +1264,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-102",
-    "sourceNumber": "A-102",
+    "id": "honeyplant-103",
+    "sourceNumber": "A-103",
     "keywords": [
       "허니플랜트",
       "가치관",
@@ -1264,8 +1285,8 @@ const extra=[
     ],
     "importance": "높음",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-103",
-    "sourceNumber": "A-103",
+    "id": "honeyplant-104",
+    "sourceNumber": "A-104",
     "keywords": [
       "허니플랜트",
       "조직문화",
@@ -1285,8 +1306,8 @@ const extra=[
     ],
     "importance": "높음",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-104",
-    "sourceNumber": "A-104",
+    "id": "honeyplant-105",
+    "sourceNumber": "A-105",
     "keywords": [
       "허니플랜트",
       "조직문화",
@@ -1306,8 +1327,8 @@ const extra=[
     ],
     "importance": "높음",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-105",
-    "sourceNumber": "A-105",
+    "id": "honeyplant-106",
+    "sourceNumber": "A-106",
     "keywords": [
       "허니플랜트",
       "조직문화",
@@ -1327,8 +1348,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-106",
-    "sourceNumber": "A-106",
+    "id": "honeyplant-107",
+    "sourceNumber": "A-107",
     "keywords": [
       "허니플랜트",
       "피드백",
@@ -1348,8 +1369,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-107",
-    "sourceNumber": "A-107",
+    "id": "honeyplant-108",
+    "sourceNumber": "A-108",
     "keywords": [
       "허니플랜트",
       "피드백",
@@ -1359,18 +1380,39 @@ const extra=[
   },
   {
     "category": "업무성향",
-    "question": "업무량이 갑자기 많아지면 어떻게 하시나요?",
-    "answer": "긴급도와 고객에게 미치는 영향을 기준으로 우선순위를 정합니다. 모든 일을 동시에 처리하면 누락이나 실수가 생길 수 있어 먼저 처리할 업무를 구분합니다. 혼자 처리하기 어렵다면 상황을 공유하고 지원을 요청하겠습니다.",
+    "question": "스트레스는 어떻게 해소하시나요?",
+    "answer": "퇴근 후에는 업무와 개인적인 시간을 구분합니다. 좋아하는 콘텐츠를 보거나 취미생활을 하며 기분을 전환하는 편입니다. 업무 문제가 원인이라면 다음에 어떻게 대응할지도 생각해 봅니다.",
     "followUps": [
       {
-        "question": "지원할 인원이 없다면요?",
-        "answer": "피해 가능성이 큰 건부터 처리하고 공통 문의는 안내를 통일해 처리하겠습니다. 지연되는 건의 예상 일정을 공유하겠습니다."
+        "question": "고객의 심한 항의가 계속 생각나면요?",
+        "answer": "개인에 대한 평가와 업무상의 불만을 구분하고 제가 할 수 있는 조치가 무엇이었는지 정리하려고 합니다."
       }
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-108",
-    "sourceNumber": "A-108",
+    "id": "honeyplant-109",
+    "sourceNumber": "A-109",
+    "keywords": [
+      "허니플랜트",
+      "업무성향",
+      "컬처핏"
+    ],
+    "retry": false
+  },
+  {
+    "category": "업무성향",
+    "question": "반복적인 업무를 지루해하지 않나요?",
+    "answer": "반복적인 업무도 서비스 운영에 필요한 중요한 업무입니다. CS는 정확성과 일관성이 중요하기 때문에 반복 업무를 안정적으로 수행하는 것도 역량이라고 생각합니다. 익숙해진 업무는 효율적으로 처리할 방법도 고민합니다.",
+    "followUps": [
+      {
+        "question": "상담 건수만 중요한 환경이라면요?",
+        "answer": "처리 건수 목표를 존중하되 정확성과 재문의 발생도 함께 고려해 안정적으로 처리하겠습니다."
+      }
+    ],
+    "importance": "보통",
+    "notes": "개인 성향과 주변의 실제 평가에 맞는 경우에만 사용하세요.",
+    "id": "honeyplant-110",
+    "sourceNumber": "A-110",
     "keywords": [
       "허니플랜트",
       "업무성향",
@@ -1390,8 +1432,8 @@ const extra=[
     ],
     "importance": "높음",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-109",
-    "sourceNumber": "A-109",
+    "id": "honeyplant-111",
+    "sourceNumber": "A-111",
     "keywords": [
       "허니플랜트",
       "업무성향",
@@ -1411,8 +1453,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-110",
-    "sourceNumber": "A-110",
+    "id": "honeyplant-112",
+    "sourceNumber": "A-112",
     "keywords": [
       "허니플랜트",
       "압박",
@@ -1432,8 +1474,50 @@ const extra=[
     ],
     "importance": "높음",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-111",
-    "sourceNumber": "A-111",
+    "id": "honeyplant-113",
+    "sourceNumber": "A-113",
+    "keywords": [
+      "허니플랜트",
+      "압박",
+      "컬처핏"
+    ],
+    "retry": false
+  },
+  {
+    "category": "압박",
+    "question": "회사에 맞춰 본인의 성향을 바꿀 수 있나요?",
+    "answer": "회사의 업무 방식과 조직문화에 적응하는 것은 필요하다고 생각합니다. 이전에도 여러 환경에서 각 회사의 방식에 맞춰 일했습니다. 다만 제 강점과 업무적인 가치관까지 무조건 바꾸기보다는 조직에 적응하면서 역량을 활용하고 싶습니다.",
+    "followUps": [
+      {
+        "question": "기존 방식이 비효율적이어도 따를 건가요?",
+        "answer": "먼저 기존 방식의 배경을 이해하고 주어진 기준을 따르겠습니다. 개선이 필요하다면 근거를 가지고 제안하겠습니다."
+      }
+    ],
+    "importance": "보통",
+    "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
+    "id": "honeyplant-114",
+    "sourceNumber": "A-114",
+    "keywords": [
+      "허니플랜트",
+      "압박",
+      "컬처핏"
+    ],
+    "retry": false
+  },
+  {
+    "category": "압박",
+    "question": "입사 후 생각했던 회사와 다르다면 어떻게 하시겠어요?",
+    "answer": "어느 회사든 입사 전에 알 수 있는 정보에는 한계가 있습니다. 우선 실제 업무와 조직을 이해하고 적응하려고 노력하겠습니다. 서로 기대하는 부분이 다르다면 소통을 통해 해결하고 싶습니다.",
+    "followUps": [
+      {
+        "question": "근무조건이 안내받은 것과 다르면요?",
+        "answer": "어떤 부분이 다른지 확인하고 담당자와 논의하겠습니다. 사전에 합의한 근무조건은 중요한 기준이라고 생각합니다."
+      }
+    ],
+    "importance": "보통",
+    "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
+    "id": "honeyplant-115",
+    "sourceNumber": "A-115",
     "keywords": [
       "허니플랜트",
       "압박",
@@ -1453,8 +1537,8 @@ const extra=[
     ],
     "importance": "보통",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-112",
-    "sourceNumber": "A-112",
+    "id": "honeyplant-116",
+    "sourceNumber": "A-116",
     "keywords": [
       "허니플랜트",
       "압박",
@@ -1474,8 +1558,8 @@ const extra=[
     ],
     "importance": "높음",
     "notes": "2026-12-08 면접 준비용 예시. 실제 경험과 일치하는지 확인하세요.",
-    "id": "honeyplant-113",
-    "sourceNumber": "A-113",
+    "id": "honeyplant-117",
+    "sourceNumber": "A-117",
     "keywords": [
       "허니플랜트",
       "압박",
